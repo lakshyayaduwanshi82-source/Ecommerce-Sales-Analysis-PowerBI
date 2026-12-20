@@ -22,3 +22,5 @@ This interactive Power BI dashboard provides a comprehensive analysis of retail 
 * **Tool:** Microsoft Power BI
 * **Features:** Interactive Slicers (Quarter & Category), KPI Cards, Donut Charts, Clustered/Stacked Bar Charts, and Custom Dark UI Theme.
 *
+
+<img width="1314" height="674" alt="image" src="https://github.com/user-attachments/assets/6c3c0bd2-0f8c-41dc-843b-61f32377c9bd" />
